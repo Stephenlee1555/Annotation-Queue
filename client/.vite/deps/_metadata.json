@@ -1,0 +1,70 @@
+{
+  "hash": "b9260a4f",
+  "configHash": "f9cc8f38",
+  "lockfileHash": "07341dff",
+  "browserHash": "2d6a7021",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/.pnpm/react@19.2.0/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "9a610dc0",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/.pnpm/react@19.2.0/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "cf1623c3",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/.pnpm/react-dom@19.2.0_react@19.2.0/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "98b53762",
+      "needsInterop": true
+    },
+    "clsx": {
+      "src": "../../node_modules/.pnpm/clsx@2.1.1/node_modules/clsx/dist/clsx.mjs",
+      "file": "clsx.js",
+      "fileHash": "54ba5ce3",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../node_modules/.pnpm/lucide-react@0.555.0_react@19.2.0/node_modules/lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "2aa4f368",
+      "needsInterop": false
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/.pnpm/react-router-dom@7.9.6_reac_b967de791348b38b12787b51200750ef/node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "7c0b5d95",
+      "needsInterop": false
+    },
+    "swr": {
+      "src": "../../node_modules/.pnpm/swr@2.3.6_react@19.2.0/node_modules/swr/dist/index/index.mjs",
+      "file": "swr.js",
+      "fileHash": "e6b64f38",
+      "needsInterop": false
+    },
+    "swr/mutation": {
+      "src": "../../node_modules/.pnpm/swr@2.3.6_react@19.2.0/node_modules/swr/dist/mutation/index.mjs",
+      "file": "swr_mutation.js",
+      "fileHash": "78d05fd9",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-2AC5I23E": {
+      "file": "chunk-2AC5I23E.js"
+    },
+    "chunk-YYO764IK": {
+      "file": "chunk-YYO764IK.js"
+    },
+    "chunk-ZF7FVN6S": {
+      "file": "chunk-ZF7FVN6S.js"
+    },
+    "chunk-G3PMV62Z": {
+      "file": "chunk-G3PMV62Z.js"
+    }
+  }
+}
